@@ -34,7 +34,6 @@
 		</Item>
 		<Item Name="Download from RIO.vi" Type="VI" URL="../Download from RIO.vi"/>
 		<Item Name="PC Monitor.vi" Type="VI" URL="../PC Monitor.vi"/>
-		<Item Name="Test Signal Protection V1.3.vi" Type="VI" URL="../../Detection test/Test Signal Protection V1.3.vi"/>
 		<Item Name="Dependencies" Type="Dependencies">
 			<Item Name="vi.lib" Type="Folder">
 				<Item Name="Acquire Semaphore.vi" Type="VI" URL="/&lt;vilib&gt;/Utility/semaphor.llb/Acquire Semaphore.vi"/>
