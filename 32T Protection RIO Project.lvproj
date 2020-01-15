@@ -148,6 +148,9 @@ DirectoryIndex index.htm
 		<Property Name="target.WebServer.ViAccess" Type="Str">+*</Property>
 		<Property Name="target.webservices.SecurityAPIKey" Type="Str">PqVr/ifkAQh+lVrdPIykXlFvg12GhhQFR8H9cUhphgg=:pTe9HRlQuMfJxAG6QCGq7UvoUpJzAzWGKy5SbZ+roSU=</Property>
 		<Property Name="target.webservices.ValidTimestampWindow" Type="Int">15</Property>
+		<Item Name="RT Software" Type="Folder">
+			<Item Name="data display.vi" Type="VI" URL="../data display.vi"/>
+		</Item>
 		<Item Name="Chassis" Type="cRIO Chassis">
 			<Property Name="crio.ProgrammingMode" Type="Str">fpga</Property>
 			<Property Name="crio.ResourceID" Type="Str">RIO0</Property>
@@ -1070,7 +1073,6 @@ DirectoryIndex index.htm
 				<Property Name="crio.ModuleContainerType" Type="Str">crio.RSIModuleContainer</Property>
 			</Item>
 		</Item>
-		<Item Name="data display.vi" Type="VI" URL="../data display.vi"/>
 		<Item Name="Network_variables.lvlib" Type="Library" URL="../network variables/Network_variables.lvlib"/>
 		<Item Name="Dependencies" Type="Dependencies">
 			<Item Name="vi.lib" Type="Folder">
@@ -1120,7 +1122,7 @@ DirectoryIndex index.htm
 				<Property Name="Source[0].itemID" Type="Str">{15B10063-34B1-4F6E-884F-22651708C471}</Property>
 				<Property Name="Source[0].type" Type="Str">Container</Property>
 				<Property Name="Source[1].destinationIndex" Type="Int">0</Property>
-				<Property Name="Source[1].itemID" Type="Ref">/32T-Protection-RIO/data display.vi</Property>
+				<Property Name="Source[1].itemID" Type="Ref">/32T-Protection-RIO/RT Software/data display.vi</Property>
 				<Property Name="Source[1].sourceInclusion" Type="Str">TopLevel</Property>
 				<Property Name="Source[1].type" Type="Str">VI</Property>
 				<Property Name="SourceCount" Type="Int">2</Property>
