@@ -149,7 +149,7 @@ DirectoryIndex index.htm
 				<Item Name="Detection 32T FPGA Ref.ctl" Type="VI" URL="../Detection SubVIs/Detection 32T FPGA Ref.ctl"/>
 				<Item Name="Detection 32T Net Conn Handler.ctl" Type="VI" URL="../Detection SubVIs/Detection 32T Net Conn Handler.ctl"/>
 				<Item Name="Detection RT Close File.vi" Type="VI" URL="../Detection SubVIs/Detection RT Close File.vi"/>
-				<Item Name="Detection RT Command Logging.vi" Type="VI" URL="../../Interlock/SubVI/Detection RT Command Logging.vi"/>
+				<Item Name="Detection RT Command Logging.vi" Type="VI" URL="../Detection SubVIs/Detection RT Command Logging.vi"/>
 				<Item Name="Detection RT FPGA Status Info.ctl" Type="VI" URL="../Detection SubVIs/Detection RT FPGA Status Info.ctl"/>
 				<Item Name="Detection RT FPGA Status String.vi" Type="VI" URL="../Detection SubVIs/Detection RT FPGA Status String.vi"/>
 				<Item Name="Detection RT Get Command and Process.vi" Type="VI" URL="../Detection SubVIs/Detection RT Get Command and Process.vi"/>
@@ -162,7 +162,7 @@ DirectoryIndex index.htm
 				<Item Name="Detection RT Save FPGA Config Parameters to File.vi" Type="VI" URL="../Detection SubVIs/Detection RT Save FPGA Config Parameters to File.vi"/>
 				<Item Name="Detection RT System Reporting.vi" Type="VI" URL="../Detection SubVIs/Detection RT System Reporting.vi"/>
 				<Item Name="Detection RT Wait for Network Connections.vi" Type="VI" URL="../Detection SubVIs/Detection RT Wait for Network Connections.vi"/>
-				<Item Name="Detection RT Write Config Parameters to File.vi" Type="VI" URL="../../Interlock/SubVI/Detection RT Write Config Parameters to File.vi"/>
+				<Item Name="Detection RT Write Config Parameters to File.vi" Type="VI" URL="../Detection SubVIs/Detection RT Write Config Parameters to File.vi"/>
 				<Item Name="Detection RT Write Config Parameters to FPGA.vi" Type="VI" URL="../Detection SubVIs/Detection RT Write Config Parameters to FPGA.vi"/>
 				<Item Name="Detection RT Write Quench Data.vi" Type="VI" URL="../Detection SubVIs/Detection RT Write Quench Data.vi"/>
 				<Item Name="Download Stored Trip File.vi" Type="VI" URL="../Detection SubVIs/Download Stored Trip File.vi"/>
