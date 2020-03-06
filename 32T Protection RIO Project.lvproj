@@ -110,6 +110,16 @@ DirectoryIndex index.htm
 		<Property Name="target.webservices.ValidTimestampWindow" Type="Int">15</Property>
 		<Item Name="RT Software" Type="Folder">
 			<Item Name="SubVIs" Type="Folder">
+				<Item Name="Circular Buffer" Type="Folder">
+					<Item Name="Circular Data Buffer Filtered.vi" Type="VI" URL="../Detection SubVIs/Circular Data Buffer Filtered.vi"/>
+					<Item Name="Circular Data Buffer Raw.vi" Type="VI" URL="../Detection SubVIs/Circular Data Buffer Raw.vi"/>
+					<Item Name="Condition Input Data.vi" Type="VI" URL="../Detection SubVIs/Condition Input Data.vi"/>
+					<Item Name="Fetch New Filtered Data.vi" Type="VI" URL="../Detection SubVIs/Fetch New Filtered Data.vi"/>
+					<Item Name="Raw Data Send Next Chunk.vi" Type="VI" URL="../Detection SubVIs/Raw Data Send Next Chunk.vi"/>
+					<Item Name="Raw Data Start Transfer.vi" Type="VI" URL="../Detection SubVIs/Raw Data Start Transfer.vi"/>
+					<Item Name="Raw File Header Text.vi" Type="VI" URL="../Detection SubVIs/Raw File Header Text.vi"/>
+					<Item Name="Read Location in range.vi" Type="VI" URL="../Detection SubVIs/Read Location in range.vi"/>
+				</Item>
 				<Item Name="TCP Functions" Type="Folder">
 					<Item Name="TCP Read Length and Value (2D Array Dbl).vi" Type="VI" URL="../Detection SubVIs/TCP Functions/TCP Read Length and Value (2D Array Dbl).vi"/>
 					<Item Name="TCP Read Length and Value (Array Dbl).vi" Type="VI" URL="../Detection SubVIs/TCP Functions/TCP Read Length and Value (Array Dbl).vi"/>
@@ -1207,8 +1217,8 @@ DirectoryIndex index.htm
 				<Property Name="Bld_excludedDirectory[2]" Type="Path">/C/ProgramData/National Instruments/InstCache/19.0</Property>
 				<Property Name="Bld_excludedDirectory[3]" Type="Path">/C/Users/sth/Documents/LabVIEW Data/2019(32-bit)/ExtraVILib</Property>
 				<Property Name="Bld_excludedDirectoryCount" Type="Int">4</Property>
-				<Property Name="Bld_localDestDir" Type="Path">../builds/NI_AB_PROJECTNAME/NI_AB_TARGETNAME/Detection 32T Handler</Property>
-				<Property Name="Bld_localDestDirType" Type="Str">relativeToCommon</Property>
+				<Property Name="Bld_localDestDir" Type="Path">../Builds/NI_AB_PROJECTNAME/NI_AB_TARGETNAME/Detection 32T Handler</Property>
+				<Property Name="Bld_localDestDirType" Type="Str">relativeToProject</Property>
 				<Property Name="Bld_previewCacheID" Type="Str">{F3624BC9-BF2E-455B-9C9A-56092491DD5D}</Property>
 				<Property Name="Bld_targetDestDir" Type="Path">/home/lvuser/natinst/bin</Property>
 				<Property Name="Bld_version.build" Type="Int">1</Property>
@@ -1220,13 +1230,14 @@ DirectoryIndex index.htm
 				<Property Name="Destination[1].path" Type="Path">/home/lvuser/natinst/bin/data</Property>
 				<Property Name="Destination[1].path.type" Type="Str">&lt;none&gt;</Property>
 				<Property Name="DestinationCount" Type="Int">2</Property>
-				<Property Name="Source[0].itemID" Type="Str">{5DB98022-6270-407E-B272-0F0C0F23353A}</Property>
+				<Property Name="Source[0].itemID" Type="Str">{823E9AA7-5024-49B8-BDFF-681EC28C0A37}</Property>
 				<Property Name="Source[0].type" Type="Str">Container</Property>
 				<Property Name="Source[1].destinationIndex" Type="Int">0</Property>
 				<Property Name="Source[1].itemID" Type="Ref">/32T-Protection-RIO/RT Software/Detection 32T Handler.vi</Property>
 				<Property Name="Source[1].sourceInclusion" Type="Str">Include</Property>
 				<Property Name="Source[1].type" Type="Str">VI</Property>
 				<Property Name="Source[2].Container.applyDestination" Type="Bool">true</Property>
+				<Property Name="Source[2].Container.applyProperties" Type="Bool">true</Property>
 				<Property Name="Source[2].Container.depDestIndex" Type="Int">0</Property>
 				<Property Name="Source[2].itemID" Type="Ref">/32T-Protection-RIO/RT Software</Property>
 				<Property Name="Source[2].type" Type="Str">Container</Property>
