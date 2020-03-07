@@ -164,10 +164,12 @@ DirectoryIndex index.htm
 				<Item Name="Detection RT FPGA Status String.vi" Type="VI" URL="../Detection SubVIs/Detection RT FPGA Status String.vi"/>
 				<Item Name="Detection RT Get Command and Process.vi" Type="VI" URL="../Detection SubVIs/Detection RT Get Command and Process.vi"/>
 				<Item Name="Detection RT Globals.vi" Type="VI" URL="../Detection SubVIs/Detection RT Globals.vi"/>
+				<Item Name="Detection RT HeaderFile String.vi" Type="VI" URL="../Detection SubVIs/Detection RT HeaderFile String.vi"/>
 				<Item Name="Detection RT Launch New Network Connection.vi" Type="VI" URL="../Detection SubVIs/Detection RT Launch New Network Connection.vi"/>
 				<Item Name="Detection RT Load All Values and Start FPGA.vi" Type="VI" URL="../Detection SubVIs/Detection RT Load All Values and Start FPGA.vi"/>
 				<Item Name="Detection RT Open File and Write Header.vi" Type="VI" URL="../Detection SubVIs/Detection RT Open File and Write Header.vi"/>
 				<Item Name="Detection RT Open Server VI ref.vi" Type="VI" URL="../Detection SubVIs/Detection RT Open Server VI ref.vi"/>
+				<Item Name="Detection RT Read FIFOs.vi" Type="VI" URL="../Detection SubVIs/Detection RT Read FIFOs.vi"/>
 				<Item Name="Detection RT Read Param File and set FPGA.vi" Type="VI" URL="../Detection SubVIs/Detection RT Read Param File and set FPGA.vi"/>
 				<Item Name="Detection RT Save FPGA Config Parameters to File.vi" Type="VI" URL="../Detection SubVIs/Detection RT Save FPGA Config Parameters to File.vi"/>
 				<Item Name="Detection RT System Reporting.vi" Type="VI" URL="../Detection SubVIs/Detection RT System Reporting.vi"/>
@@ -1020,7 +1022,7 @@ DirectoryIndex index.htm
 						<Property Name="Comp.CustomXilinxParameters" Type="Str"></Property>
 						<Property Name="Comp.MaxFanout" Type="Int">-1</Property>
 						<Property Name="Comp.RandomSeed" Type="Bool">false</Property>
-						<Property Name="Comp.Version.Build" Type="Int">24</Property>
+						<Property Name="Comp.Version.Build" Type="Int">25</Property>
 						<Property Name="Comp.Version.Fix" Type="Int">0</Property>
 						<Property Name="Comp.Version.Major" Type="Int">1</Property>
 						<Property Name="Comp.Version.Minor" Type="Int">0</Property>
@@ -1259,7 +1261,7 @@ DirectoryIndex index.htm
 				<Property Name="Bld_modifyLibraryFile" Type="Bool">true</Property>
 				<Property Name="Bld_previewCacheID" Type="Str">{C4B33705-E3E8-48E7-9D23-390E3C9C80BC}</Property>
 				<Property Name="Bld_targetDestDir" Type="Path">/home/lvuser/natinst/bin</Property>
-				<Property Name="Bld_version.build" Type="Int">46</Property>
+				<Property Name="Bld_version.build" Type="Int">47</Property>
 				<Property Name="Bld_version.major" Type="Int">1</Property>
 				<Property Name="Destination[0].destName" Type="Str">startup.rtexe</Property>
 				<Property Name="Destination[0].path" Type="Path">/home/lvuser/natinst/bin/startup.rtexe</Property>
