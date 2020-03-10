@@ -7,3 +7,12 @@
 [My Computer]
 My Computer = "146.201.236.88"
 
+[RT CompactRIO Target 9042]
+RT CompactRIO Target 9042 = "0.0.0.0"
+
+[RT CompactRIO Target 9043]
+RT CompactRIO Target 9043 = "0.0.0.0"
+
+[RT CompactRIO Target 9049]
+RT CompactRIO Target 9049 = "0.0.0.0"
+
