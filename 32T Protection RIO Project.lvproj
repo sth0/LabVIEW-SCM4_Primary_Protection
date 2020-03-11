@@ -111,6 +111,7 @@ DirectoryIndex index.htm
 		<Item Name="RT Software" Type="Folder">
 			<Item Name="SubVIs" Type="Folder">
 				<Item Name="Circular Buffer" Type="Folder">
+					<Item Name="Accumulate and average data.vi" Type="VI" URL="../Detection SubVIs/Accumulate and average data.vi"/>
 					<Item Name="Circular Data Buffer Filtered.vi" Type="VI" URL="../Detection SubVIs/Circular Data Buffer Filtered.vi"/>
 					<Item Name="Circular Data Buffer Raw.vi" Type="VI" URL="../Detection SubVIs/Circular Data Buffer Raw.vi"/>
 					<Item Name="Condition Input Data.vi" Type="VI" URL="../Detection SubVIs/Condition Input Data.vi"/>
@@ -1223,7 +1224,7 @@ DirectoryIndex index.htm
 				<Property Name="Bld_localDestDirType" Type="Str">relativeToProject</Property>
 				<Property Name="Bld_previewCacheID" Type="Str">{F3624BC9-BF2E-455B-9C9A-56092491DD5D}</Property>
 				<Property Name="Bld_targetDestDir" Type="Path">/home/lvuser/natinst/bin</Property>
-				<Property Name="Bld_version.build" Type="Int">2</Property>
+				<Property Name="Bld_version.build" Type="Int">3</Property>
 				<Property Name="Bld_version.major" Type="Int">1</Property>
 				<Property Name="Destination[0].destName" Type="Str">Destination Directory</Property>
 				<Property Name="Destination[0].path" Type="Path">/home/lvuser/natinst/bin</Property>
@@ -1261,7 +1262,7 @@ DirectoryIndex index.htm
 				<Property Name="Bld_modifyLibraryFile" Type="Bool">true</Property>
 				<Property Name="Bld_previewCacheID" Type="Str">{C4B33705-E3E8-48E7-9D23-390E3C9C80BC}</Property>
 				<Property Name="Bld_targetDestDir" Type="Path">/home/lvuser/natinst/bin</Property>
-				<Property Name="Bld_version.build" Type="Int">49</Property>
+				<Property Name="Bld_version.build" Type="Int">50</Property>
 				<Property Name="Bld_version.major" Type="Int">1</Property>
 				<Property Name="Destination[0].destName" Type="Str">startup.rtexe</Property>
 				<Property Name="Destination[0].path" Type="Path">/home/lvuser/natinst/bin/startup.rtexe</Property>
@@ -1272,7 +1273,7 @@ DirectoryIndex index.htm
 				<Property Name="Destination[1].path" Type="Path">/home/lvuser/natinst/bin/data</Property>
 				<Property Name="Destination[1].path.type" Type="Str">&lt;none&gt;</Property>
 				<Property Name="DestinationCount" Type="Int">2</Property>
-				<Property Name="Source[0].itemID" Type="Str">{AAC51BC0-DEC1-4563-B917-279906392188}</Property>
+				<Property Name="Source[0].itemID" Type="Str">{E41CA97B-62EE-4CDD-BF50-B17E929F92EC}</Property>
 				<Property Name="Source[0].type" Type="Str">Container</Property>
 				<Property Name="Source[1].destinationIndex" Type="Int">0</Property>
 				<Property Name="Source[1].itemID" Type="Ref">/32T-Protection-RIO/RT Software/SCM4 32T Protection RT.vi</Property>
