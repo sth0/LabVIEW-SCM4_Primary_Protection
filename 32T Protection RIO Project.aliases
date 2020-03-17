@@ -1,11 +1,8 @@
 [32T-Interlock-RIO]
 32T-Interlock-RIO = "32t-interlock-rio.ad.magnet.fsu.edu"
 
-[32T-Protection-RIO]
-32T-Protection-RIO = "32t-protection-rio.ad.magnet.fsu.edu"
-
 [My Computer]
-My Computer = "146.201.236.88"
+My Computer = "146.201.236.92"
 
 [RT CompactRIO Target 9042]
 RT CompactRIO Target 9042 = "0.0.0.0"
@@ -15,4 +12,7 @@ RT CompactRIO Target 9043 = "0.0.0.0"
 
 [RT CompactRIO Target 9049]
 RT CompactRIO Target 9049 = "0.0.0.0"
+
+[SCM4-PrimaryProtection]
+SCM4-PrimaryProtection = "SCM4-PrimaryProtection.ad.magnet.fsu.edu"
 
