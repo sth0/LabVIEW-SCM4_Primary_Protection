@@ -158,6 +158,7 @@ DirectoryIndex index.htm
 					<Item Name="TCP Write String+Term.vi" Type="VI" URL="../Detection SubVIs/TCP Functions/TCP Write String+Term.vi"/>
 				</Item>
 				<Item Name="Check Password.vi" Type="VI" URL="../Detection SubVIs/Check Password.vi"/>
+				<Item Name="Cleanup Log Folder.vi" Type="VI" URL="../Detection SubVIs/Cleanup Log Folder.vi"/>
 				<Item Name="Command Reply.vi" Type="VI" URL="../Detection SubVIs/Command Reply.vi"/>
 				<Item Name="Delete Oldest File.vi" Type="VI" URL="../Detection SubVIs/Delete Oldest File.vi"/>
 				<Item Name="Detection 32T Find Local ENET Addr.vi" Type="VI" URL="../Detection SubVIs/Detection 32T Find Local ENET Addr.vi"/>
@@ -176,6 +177,7 @@ DirectoryIndex index.htm
 				<Item Name="Detection RT Load All Values and Start FPGA.vi" Type="VI" URL="../Detection SubVIs/Detection RT Load All Values and Start FPGA.vi"/>
 				<Item Name="Detection RT Open File and Write Header.vi" Type="VI" URL="../Detection SubVIs/Detection RT Open File and Write Header.vi"/>
 				<Item Name="Detection RT Open Server VI ref.vi" Type="VI" URL="../Detection SubVIs/Detection RT Open Server VI ref.vi"/>
+				<Item Name="Detection RT Parse Input Data.vi" Type="VI" URL="../Detection SubVIs/Detection RT Parse Input Data.vi"/>
 				<Item Name="Detection RT Read FIFOs.vi" Type="VI" URL="../Detection SubVIs/Detection RT Read FIFOs.vi"/>
 				<Item Name="Detection RT Read Param File and set FPGA.vi" Type="VI" URL="../Detection SubVIs/Detection RT Read Param File and set FPGA.vi"/>
 				<Item Name="Detection RT Save FPGA Config Parameters to File.vi" Type="VI" URL="../Detection SubVIs/Detection RT Save FPGA Config Parameters to File.vi"/>
@@ -187,6 +189,7 @@ DirectoryIndex index.htm
 				<Item Name="Download Stored Trip File.vi" Type="VI" URL="../Detection SubVIs/Download Stored Trip File.vi"/>
 				<Item Name="Log Text.vi" Type="VI" URL="../Detection SubVIs/Log Text.vi"/>
 				<Item Name="Network Info.ctl" Type="VI" URL="../Detection SubVIs/Network Info.ctl"/>
+				<Item Name="Rsync Log Files to Server.vi" Type="VI" URL="../Detection SubVIs/Rsync Log Files to Server.vi"/>
 				<Item Name="RT System Auth Level.ctl" Type="VI" URL="../Detection SubVIs/RT System Auth Level.ctl"/>
 				<Item Name="Update Last Comm Time.vi" Type="VI" URL="../Detection SubVIs/Update Last Comm Time.vi"/>
 				<Item Name="Wait+.vi" Type="VI" URL="../../NML_Data_Acquisition/Sub VIs/Wait+.vi"/>
@@ -1091,7 +1094,7 @@ DirectoryIndex index.htm
 						<Property Name="Comp.CustomXilinxParameters" Type="Str"></Property>
 						<Property Name="Comp.MaxFanout" Type="Int">-1</Property>
 						<Property Name="Comp.RandomSeed" Type="Bool">false</Property>
-						<Property Name="Comp.Version.Build" Type="Int">37</Property>
+						<Property Name="Comp.Version.Build" Type="Int">38</Property>
 						<Property Name="Comp.Version.Fix" Type="Int">0</Property>
 						<Property Name="Comp.Version.Major" Type="Int">1</Property>
 						<Property Name="Comp.Version.Minor" Type="Int">0</Property>
@@ -1165,7 +1168,6 @@ DirectoryIndex index.htm
 				<Property Name="crio.ModuleContainerType" Type="Str">crio.RSIModuleContainer</Property>
 			</Item>
 		</Item>
-		<Item Name="Detection RT Parse Input Data.vi" Type="VI" URL="../Detection SubVIs/Detection RT Parse Input Data.vi"/>
 		<Item Name="Dependencies" Type="Dependencies">
 			<Item Name="user.lib" Type="Folder">
 				<Item Name="Current VIs Parent Directory__ogtk.vi" Type="VI" URL="/&lt;userlib&gt;/_OpenG.lib/file/file.llb/Current VIs Parent Directory__ogtk.vi"/>
@@ -1270,9 +1272,8 @@ DirectoryIndex index.htm
 				<Item Name="whitespace.ctl" Type="VI" URL="/&lt;vilib&gt;/Utility/error.llb/whitespace.ctl"/>
 			</Item>
 			<Item Name="32tprotectionrio_FPGATarget_DetectionFPGAMai_VOP2+YT4CZc.lvbitx" Type="Document" URL="../FPGA Bitfiles/32tprotectionrio_FPGATarget_DetectionFPGAMai_VOP2+YT4CZc.lvbitx"/>
-			<Item Name="Cleanup Log Folder.vi" Type="VI" URL="../Detection SubVIs/Cleanup Log Folder.vi"/>
-			<Item Name="Find Local NHMFL ENET Address.vi" Type="VI" URL="../../NML_Data_Acquisition/Sub VIs/Find Local NHMFL ENET Address.vi"/>
-			<Item Name="Get System Name.vi" Type="VI" URL="../Detection SubVIs/Get System Name.vi"/>
+			<Item Name="Find Local NHMFL ENET Address.vi" Type="VI" URL="/Y/Winders Shared Folders/NML_Data_Acquisition/Sub VIs/Find Local NHMFL ENET Address.vi"/>
+			<Item Name="Get System Name.vi" Type="VI" URL="/Y/Winders Shared Folders/NML_Data_Acquisition/NHMFL SCM PS Control/Get System Name.vi"/>
 			<Item Name="kernel32.dll" Type="Document" URL="kernel32.dll">
 				<Property Name="NI.PreserveRelativePath" Type="Bool">true</Property>
 			</Item>
@@ -1280,7 +1281,6 @@ DirectoryIndex index.htm
 			<Item Name="NiFpgaLv.dll" Type="Document" URL="NiFpgaLv.dll">
 				<Property Name="NI.PreserveRelativePath" Type="Bool">true</Property>
 			</Item>
-			<Item Name="Rsync Log Files to Server.vi" Type="VI" URL="../Detection SubVIs/Rsync Log Files to Server.vi"/>
 		</Item>
 		<Item Name="Build Specifications" Type="Build">
 			<Item Name="Detection 32T Handler" Type="Source Distribution">
@@ -1295,7 +1295,7 @@ DirectoryIndex index.htm
 				<Property Name="Bld_localDestDirType" Type="Str">relativeToProject</Property>
 				<Property Name="Bld_previewCacheID" Type="Str">{F3624BC9-BF2E-455B-9C9A-56092491DD5D}</Property>
 				<Property Name="Bld_targetDestDir" Type="Path">/home/lvuser/natinst/bin</Property>
-				<Property Name="Bld_version.build" Type="Int">20</Property>
+				<Property Name="Bld_version.build" Type="Int">23</Property>
 				<Property Name="Bld_version.major" Type="Int">1</Property>
 				<Property Name="Destination[0].destName" Type="Str">Destination Directory</Property>
 				<Property Name="Destination[0].path" Type="Path">/home/lvuser/natinst/bin</Property>
@@ -1314,6 +1314,9 @@ DirectoryIndex index.htm
 				<Property Name="Source[2].Container.applyProperties" Type="Bool">true</Property>
 				<Property Name="Source[2].Container.depDestIndex" Type="Int">0</Property>
 				<Property Name="Source[2].itemID" Type="Ref">/SCM4-PrimaryProtection/RT Software</Property>
+				<Property Name="Source[2].properties[0].type" Type="Str">Allow debugging</Property>
+				<Property Name="Source[2].properties[0].value" Type="Bool">true</Property>
+				<Property Name="Source[2].propertiesCount" Type="Int">1</Property>
 				<Property Name="Source[2].type" Type="Str">Container</Property>
 				<Property Name="SourceCount" Type="Int">3</Property>
 			</Item>
@@ -1333,7 +1336,7 @@ DirectoryIndex index.htm
 				<Property Name="Bld_modifyLibraryFile" Type="Bool">true</Property>
 				<Property Name="Bld_previewCacheID" Type="Str">{C4B33705-E3E8-48E7-9D23-390E3C9C80BC}</Property>
 				<Property Name="Bld_targetDestDir" Type="Path">/home/lvuser/natinst/bin</Property>
-				<Property Name="Bld_version.build" Type="Int">65</Property>
+				<Property Name="Bld_version.build" Type="Int">67</Property>
 				<Property Name="Bld_version.major" Type="Int">2</Property>
 				<Property Name="Destination[0].destName" Type="Str">startup.rtexe</Property>
 				<Property Name="Destination[0].path" Type="Path">/home/lvuser/natinst/bin/startup.rtexe</Property>
