@@ -223,6 +223,7 @@ DirectoryIndex index.htm
 				<Property Name="Top-Level Timing Source" Type="Str">40 MHz Onboard Clock</Property>
 				<Property Name="Top-Level Timing Source Is Default" Type="Bool">true</Property>
 				<Item Name="Modules" Type="Folder">
+					<Property Name="NI.SortType" Type="Int">3</Property>
 					<Item Name="Chassis I/O" Type="Folder">
 						<Item Name="Chassis Temperature" Type="Elemental IO">
 							<Property Name="eioAttrBag" Type="Xml"><AttributeSet name="">
@@ -283,6 +284,79 @@ DirectoryIndex index.htm
 						</Item>
 					</Item>
 					<Item Name="NI9220-AI" Type="Folder">
+						<Property Name="NI.SortType" Type="Int">3</Property>
+						<Item Name="V1" Type="Elemental IO">
+							<Property Name="eioAttrBag" Type="Xml"><AttributeSet name="">
+   <Attribute name="resource">
+   <Value>/crio_NI9220/AI0</Value>
+   </Attribute>
+</AttributeSet>
+</Property>
+							<Property Name="FPGA.PersistentID" Type="Str">{2344F0A7-4FDD-4AFD-AF3C-D92E08EBA34B}</Property>
+						</Item>
+						<Item Name="V2" Type="Elemental IO">
+							<Property Name="eioAttrBag" Type="Xml"><AttributeSet name="">
+   <Attribute name="resource">
+   <Value>/crio_NI9220/AI1</Value>
+   </Attribute>
+</AttributeSet>
+</Property>
+							<Property Name="FPGA.PersistentID" Type="Str">{AF40D1EE-0225-4B96-9F9A-AEA225FD683E}</Property>
+						</Item>
+						<Item Name="V3" Type="Elemental IO">
+							<Property Name="eioAttrBag" Type="Xml"><AttributeSet name="">
+   <Attribute name="resource">
+   <Value>/crio_NI9220/AI2</Value>
+   </Attribute>
+</AttributeSet>
+</Property>
+							<Property Name="FPGA.PersistentID" Type="Str">{F99EF7EB-72C6-416A-9F52-140DBE3A4D5A}</Property>
+						</Item>
+						<Item Name="V4" Type="Elemental IO">
+							<Property Name="eioAttrBag" Type="Xml"><AttributeSet name="">
+   <Attribute name="resource">
+   <Value>/crio_NI9220/AI3</Value>
+   </Attribute>
+</AttributeSet>
+</Property>
+							<Property Name="FPGA.PersistentID" Type="Str">{76F67D53-E84A-467F-8A69-04C0DB73F6D9}</Property>
+						</Item>
+						<Item Name="V5" Type="Elemental IO">
+							<Property Name="eioAttrBag" Type="Xml"><AttributeSet name="">
+   <Attribute name="resource">
+   <Value>/crio_NI9220/AI4</Value>
+   </Attribute>
+</AttributeSet>
+</Property>
+							<Property Name="FPGA.PersistentID" Type="Str">{BD2FC817-DADD-4D62-B6EB-56BC5E254334}</Property>
+						</Item>
+						<Item Name="V6" Type="Elemental IO">
+							<Property Name="eioAttrBag" Type="Xml"><AttributeSet name="">
+   <Attribute name="resource">
+   <Value>/crio_NI9220/AI5</Value>
+   </Attribute>
+</AttributeSet>
+</Property>
+							<Property Name="FPGA.PersistentID" Type="Str">{8C396DD6-8DC7-4781-A7E4-8DC2453B133A}</Property>
+						</Item>
+						<Item Name="VCL in" Type="Elemental IO">
+							<Property Name="eioAttrBag" Type="Xml"><AttributeSet name="">
+   <Attribute name="resource">
+   <Value>/crio_NI9220/AI6</Value>
+   </Attribute>
+</AttributeSet>
+</Property>
+							<Property Name="FPGA.PersistentID" Type="Str">{8D012B95-1503-4EFA-941E-0961F4981350}</Property>
+						</Item>
+						<Item Name="VCL out" Type="Elemental IO">
+							<Property Name="eioAttrBag" Type="Xml"><AttributeSet name="">
+   <Attribute name="resource">
+   <Value>/crio_NI9220/AI7</Value>
+   </Attribute>
+</AttributeSet>
+</Property>
+							<Property Name="FPGA.PersistentID" Type="Str">{35B48AA2-C620-4BDF-824C-3AA3D9DE4DE9}</Property>
+						</Item>
 						<Item Name="Bus in" Type="Elemental IO">
 							<Property Name="eioAttrBag" Type="Xml"><AttributeSet name="">
    <Attribute name="resource">
@@ -290,7 +364,7 @@ DirectoryIndex index.htm
    </Attribute>
 </AttributeSet>
 </Property>
-							<Property Name="FPGA.PersistentID" Type="Str">{3348982A-04E1-4B4D-BC13-907B0FDBE6DC}</Property>
+							<Property Name="FPGA.PersistentID" Type="Str">{490C2A3C-F11E-4117-9C09-045E428BEA2E}</Property>
 						</Item>
 						<Item Name="Bus out" Type="Elemental IO">
 							<Property Name="eioAttrBag" Type="Xml"><AttributeSet name="">
@@ -299,16 +373,7 @@ DirectoryIndex index.htm
    </Attribute>
 </AttributeSet>
 </Property>
-							<Property Name="FPGA.PersistentID" Type="Str">{66045A74-C53D-4BEC-A527-A37ABC9FF84C}</Property>
-						</Item>
-						<Item Name="HTS shunt" Type="Elemental IO">
-							<Property Name="eioAttrBag" Type="Xml"><AttributeSet name="">
-   <Attribute name="resource">
-   <Value>/crio_NI9220/AI13</Value>
-   </Attribute>
-</AttributeSet>
-</Property>
-							<Property Name="FPGA.PersistentID" Type="Str">{2A07C4D3-65AB-404C-9C87-1CE203510372}</Property>
+							<Property Name="FPGA.PersistentID" Type="Str">{07F859C8-EFC0-4F90-A117-F70D0A036346}</Property>
 						</Item>
 						<Item Name="Jumper" Type="Elemental IO">
 							<Property Name="eioAttrBag" Type="Xml"><AttributeSet name="">
@@ -328,6 +393,24 @@ DirectoryIndex index.htm
 </Property>
 							<Property Name="FPGA.PersistentID" Type="Str">{FB7E48E6-94E3-4796-868B-CA09FCCC229B}</Property>
 						</Item>
+						<Item Name="Quench loop" Type="Elemental IO">
+							<Property Name="eioAttrBag" Type="Xml"><AttributeSet name="">
+   <Attribute name="resource">
+   <Value>/crio_NI9220/AI12</Value>
+   </Attribute>
+</AttributeSet>
+</Property>
+							<Property Name="FPGA.PersistentID" Type="Str">{BE0514CD-5B74-4754-9F95-38DFB8AD581B}</Property>
+						</Item>
+						<Item Name="HTS shunt" Type="Elemental IO">
+							<Property Name="eioAttrBag" Type="Xml"><AttributeSet name="">
+   <Attribute name="resource">
+   <Value>/crio_NI9220/AI13</Value>
+   </Attribute>
+</AttributeSet>
+</Property>
+							<Property Name="FPGA.PersistentID" Type="Str">{10956CCB-C142-42AF-A738-E0D34883E07C}</Property>
+						</Item>
 						<Item Name="LTS shunt" Type="Elemental IO">
 							<Property Name="eioAttrBag" Type="Xml"><AttributeSet name="">
    <Attribute name="resource">
@@ -336,15 +419,6 @@ DirectoryIndex index.htm
 </AttributeSet>
 </Property>
 							<Property Name="FPGA.PersistentID" Type="Str">{942CF835-BBB7-4279-9826-313AD4AA0AD4}</Property>
-						</Item>
-						<Item Name="Quench loop" Type="Elemental IO">
-							<Property Name="eioAttrBag" Type="Xml"><AttributeSet name="">
-   <Attribute name="resource">
-   <Value>/crio_NI9220/AI12</Value>
-   </Attribute>
-</AttributeSet>
-</Property>
-							<Property Name="FPGA.PersistentID" Type="Str">{58E554DF-5F18-42B5-9C74-05E6736C3E76}</Property>
 						</Item>
 						<Item Name="Switchbox 1 current" Type="Elemental IO">
 							<Property Name="eioAttrBag" Type="Xml"><AttributeSet name="">
@@ -355,80 +429,107 @@ DirectoryIndex index.htm
 </Property>
 							<Property Name="FPGA.PersistentID" Type="Str">{7140866F-181E-4005-8739-4D8D369FCF17}</Property>
 						</Item>
-						<Item Name="V1" Type="Elemental IO">
-							<Property Name="eioAttrBag" Type="Xml"><AttributeSet name="">
-   <Attribute name="resource">
-   <Value>/crio_NI9220/AI0</Value>
-   </Attribute>
-</AttributeSet>
-</Property>
-							<Property Name="FPGA.PersistentID" Type="Str">{25332A42-4752-487D-9D9E-5F7A9D35E740}</Property>
-						</Item>
-						<Item Name="V2" Type="Elemental IO">
-							<Property Name="eioAttrBag" Type="Xml"><AttributeSet name="">
-   <Attribute name="resource">
-   <Value>/crio_NI9220/AI1</Value>
-   </Attribute>
-</AttributeSet>
-</Property>
-							<Property Name="FPGA.PersistentID" Type="Str">{5C3A8EE3-EDD5-4908-B15B-0A3E2AB6F3DF}</Property>
-						</Item>
-						<Item Name="V3" Type="Elemental IO">
-							<Property Name="eioAttrBag" Type="Xml"><AttributeSet name="">
-   <Attribute name="resource">
-   <Value>/crio_NI9220/AI2</Value>
-   </Attribute>
-</AttributeSet>
-</Property>
-							<Property Name="FPGA.PersistentID" Type="Str">{6441E98D-AF3C-4274-B50D-D5DF7AEB25EE}</Property>
-						</Item>
-						<Item Name="V4" Type="Elemental IO">
-							<Property Name="eioAttrBag" Type="Xml"><AttributeSet name="">
-   <Attribute name="resource">
-   <Value>/crio_NI9220/AI3</Value>
-   </Attribute>
-</AttributeSet>
-</Property>
-							<Property Name="FPGA.PersistentID" Type="Str">{B043EE19-4BC4-4610-8ACF-0DBCEB3C9B2A}</Property>
-						</Item>
-						<Item Name="V5" Type="Elemental IO">
-							<Property Name="eioAttrBag" Type="Xml"><AttributeSet name="">
-   <Attribute name="resource">
-   <Value>/crio_NI9220/AI4</Value>
-   </Attribute>
-</AttributeSet>
-</Property>
-							<Property Name="FPGA.PersistentID" Type="Str">{3F8B9D29-DA7B-4F4D-A077-3BDE686D0A9C}</Property>
-						</Item>
-						<Item Name="V6" Type="Elemental IO">
-							<Property Name="eioAttrBag" Type="Xml"><AttributeSet name="">
-   <Attribute name="resource">
-   <Value>/crio_NI9220/AI5</Value>
-   </Attribute>
-</AttributeSet>
-</Property>
-							<Property Name="FPGA.PersistentID" Type="Str">{EE790376-0719-4594-8D7E-44251D1D25AD}</Property>
-						</Item>
-						<Item Name="VCL in" Type="Elemental IO">
-							<Property Name="eioAttrBag" Type="Xml"><AttributeSet name="">
-   <Attribute name="resource">
-   <Value>/crio_NI9220/AI6</Value>
-   </Attribute>
-</AttributeSet>
-</Property>
-							<Property Name="FPGA.PersistentID" Type="Str">{3BC2D22B-AAAA-491E-81AE-1AC5824DCCC9}</Property>
-						</Item>
-						<Item Name="VCL out" Type="Elemental IO">
-							<Property Name="eioAttrBag" Type="Xml"><AttributeSet name="">
-   <Attribute name="resource">
-   <Value>/crio_NI9220/AI7</Value>
-   </Attribute>
-</AttributeSet>
-</Property>
-							<Property Name="FPGA.PersistentID" Type="Str">{E77860A5-8B08-4308-8FCA-EA94F7B4CCDF}</Property>
-						</Item>
 					</Item>
 					<Item Name="NI9220/2-AI" Type="Folder">
+						<Item Name="Switchbox 2 current" Type="Elemental IO">
+							<Property Name="eioAttrBag" Type="Xml"><AttributeSet name="">
+   <Attribute name="resource">
+   <Value>/crio_NI9220-2/AI0</Value>
+   </Attribute>
+</AttributeSet>
+</Property>
+							<Property Name="FPGA.PersistentID" Type="Str">{DEAD15AA-2A0D-4648-8D0C-4E980DB3D935}</Property>
+						</Item>
+						<Item Name="SQD Sum" Type="Elemental IO">
+							<Property Name="eioAttrBag" Type="Xml"><AttributeSet name="">
+   <Attribute name="resource">
+   <Value>/crio_NI9220-2/AI1</Value>
+   </Attribute>
+</AttributeSet>
+</Property>
+							<Property Name="FPGA.PersistentID" Type="Str">{0AB5CBD3-8772-45FE-B539-3FC28213C056}</Property>
+						</Item>
+						<Item Name="Switchbox 1 battery voltage" Type="Elemental IO">
+							<Property Name="eioAttrBag" Type="Xml"><AttributeSet name="">
+   <Attribute name="resource">
+   <Value>/crio_NI9220-2/AI2</Value>
+   </Attribute>
+</AttributeSet>
+</Property>
+							<Property Name="FPGA.PersistentID" Type="Str">{D775FD3B-DBDE-4EA0-9B45-EED3D625A2EE}</Property>
+						</Item>
+						<Item Name="Switchbox 1 contactor out" Type="Elemental IO">
+							<Property Name="eioAttrBag" Type="Xml"><AttributeSet name="">
+   <Attribute name="resource">
+   <Value>/crio_NI9220-2/AI3</Value>
+   </Attribute>
+</AttributeSet>
+</Property>
+							<Property Name="FPGA.PersistentID" Type="Str">{7B0A2BD8-07A9-4183-AFF3-9D36B7FB615F}</Property>
+						</Item>
+						<Item Name="Switchbox 1 IGBT 1 out" Type="Elemental IO">
+							<Property Name="eioAttrBag" Type="Xml"><AttributeSet name="">
+   <Attribute name="resource">
+   <Value>/crio_NI9220-2/AI4</Value>
+   </Attribute>
+</AttributeSet>
+</Property>
+							<Property Name="FPGA.PersistentID" Type="Str">{833742AF-E377-4D53-B7CB-55926840440F}</Property>
+						</Item>
+						<Item Name="Switchbox 1 Voltage out" Type="Elemental IO">
+							<Property Name="eioAttrBag" Type="Xml"><AttributeSet name="">
+   <Attribute name="resource">
+   <Value>/crio_NI9220-2/AI5</Value>
+   </Attribute>
+</AttributeSet>
+</Property>
+							<Property Name="FPGA.PersistentID" Type="Str">{28D8D61E-EA66-4518-915B-5A97D2227C7F}</Property>
+						</Item>
+						<Item Name="SQD Diff" Type="Elemental IO">
+							<Property Name="eioAttrBag" Type="Xml"><AttributeSet name="">
+   <Attribute name="resource">
+   <Value>/crio_NI9220-2/AI6</Value>
+   </Attribute>
+</AttributeSet>
+</Property>
+							<Property Name="FPGA.PersistentID" Type="Str">{3595529D-1158-44DF-93C4-CF82AC48915B}</Property>
+						</Item>
+						<Item Name="Switchbox 2 battery voltage" Type="Elemental IO">
+							<Property Name="eioAttrBag" Type="Xml"><AttributeSet name="">
+   <Attribute name="resource">
+   <Value>/crio_NI9220-2/AI7</Value>
+   </Attribute>
+</AttributeSet>
+</Property>
+							<Property Name="FPGA.PersistentID" Type="Str">{379AAA19-B3D6-4CCE-96EE-28078DAC6776}</Property>
+						</Item>
+						<Item Name="Switchbox 2 contactor out" Type="Elemental IO">
+							<Property Name="eioAttrBag" Type="Xml"><AttributeSet name="">
+   <Attribute name="resource">
+   <Value>/crio_NI9220-2/AI8</Value>
+   </Attribute>
+</AttributeSet>
+</Property>
+							<Property Name="FPGA.PersistentID" Type="Str">{07A4F6AE-55BD-4941-9A2D-C07FF2D79FF0}</Property>
+						</Item>
+						<Item Name="Switchbox 2 IGBT 1 out" Type="Elemental IO">
+							<Property Name="eioAttrBag" Type="Xml"><AttributeSet name="">
+   <Attribute name="resource">
+   <Value>/crio_NI9220-2/AI9</Value>
+   </Attribute>
+</AttributeSet>
+</Property>
+							<Property Name="FPGA.PersistentID" Type="Str">{E49AC0B5-9E6B-4172-BE84-7971DCE09C04}</Property>
+						</Item>
+						<Item Name="Switchbox 2 Voltage out" Type="Elemental IO">
+							<Property Name="eioAttrBag" Type="Xml"><AttributeSet name="">
+   <Attribute name="resource">
+   <Value>/crio_NI9220-2/AI10</Value>
+   </Attribute>
+</AttributeSet>
+</Property>
+							<Property Name="FPGA.PersistentID" Type="Str">{BB7CB390-53D3-485F-A881-C102BD0267EA}</Property>
+						</Item>
 						<Item Name="Battery Bank Soft Gnd" Type="Elemental IO">
 							<Property Name="eioAttrBag" Type="Xml"><AttributeSet name="">
    <Attribute name="resource">
@@ -437,6 +538,15 @@ DirectoryIndex index.htm
 </AttributeSet>
 </Property>
 							<Property Name="FPGA.PersistentID" Type="Str">{470BFADC-729D-49D1-B74C-2D63D95507F6}</Property>
+						</Item>
+						<Item Name="PQD IGBT CMD" Type="Elemental IO">
+							<Property Name="eioAttrBag" Type="Xml"><AttributeSet name="">
+   <Attribute name="resource">
+   <Value>/crio_NI9220-2/AI12</Value>
+   </Attribute>
+</AttributeSet>
+</Property>
+							<Property Name="FPGA.PersistentID" Type="Str">{90CA69AA-8436-4E97-9698-7E11DCE6AADD}</Property>
 						</Item>
 						<Item Name="PQD Contact CMD" Type="Elemental IO">
 							<Property Name="eioAttrBag" Type="Xml"><AttributeSet name="">
@@ -447,23 +557,14 @@ DirectoryIndex index.htm
 </Property>
 							<Property Name="FPGA.PersistentID" Type="Str">{D056FE47-BA09-44DE-A546-09C9880F1DFB}</Property>
 						</Item>
-						<Item Name="PQD IGBT CMD" Type="Elemental IO">
+						<Item Name="SW2 Contact CMD" Type="Elemental IO">
 							<Property Name="eioAttrBag" Type="Xml"><AttributeSet name="">
    <Attribute name="resource">
-   <Value>/crio_NI9220-2/AI12</Value>
+   <Value>/crio_NI9220-2/AI14</Value>
    </Attribute>
 </AttributeSet>
 </Property>
-							<Property Name="FPGA.PersistentID" Type="Str">{777C5A22-E50C-4F1B-B403-15B9C64E01D9}</Property>
-						</Item>
-						<Item Name="SQD Diff" Type="Elemental IO">
-							<Property Name="eioAttrBag" Type="Xml"><AttributeSet name="">
-   <Attribute name="resource">
-   <Value>/crio_NI9220-2/AI6</Value>
-   </Attribute>
-</AttributeSet>
-</Property>
-							<Property Name="FPGA.PersistentID" Type="Str">{DEB6FAC7-41C5-4F05-81BB-FA81492AC24C}</Property>
+							<Property Name="FPGA.PersistentID" Type="Str">{CF096DB2-300A-4A3B-85C2-E6FFB669AE30}</Property>
 						</Item>
 						<Item Name="SQD IGBT CMD" Type="Elemental IO">
 							<Property Name="eioAttrBag" Type="Xml"><AttributeSet name="">
@@ -474,107 +575,89 @@ DirectoryIndex index.htm
 </Property>
 							<Property Name="FPGA.PersistentID" Type="Str">{46E28A41-6100-435A-8B42-3AD20B7D7656}</Property>
 						</Item>
-						<Item Name="SQD Sum" Type="Elemental IO">
-							<Property Name="eioAttrBag" Type="Xml"><AttributeSet name="">
-   <Attribute name="resource">
-   <Value>/crio_NI9220-2/AI1</Value>
-   </Attribute>
-</AttributeSet>
-</Property>
-							<Property Name="FPGA.PersistentID" Type="Str">{3741BDD8-A3E7-4CC6-8BA9-3BC30ABA139F}</Property>
-						</Item>
-						<Item Name="SW2 Contact CMD" Type="Elemental IO">
-							<Property Name="eioAttrBag" Type="Xml"><AttributeSet name="">
-   <Attribute name="resource">
-   <Value>/crio_NI9220-2/AI14</Value>
-   </Attribute>
-</AttributeSet>
-</Property>
-							<Property Name="FPGA.PersistentID" Type="Str">{67CB3C77-8FA8-49AF-B1AE-FC333AD974BF}</Property>
-						</Item>
-						<Item Name="Switchbox 1 battery voltage" Type="Elemental IO">
-							<Property Name="eioAttrBag" Type="Xml"><AttributeSet name="">
-   <Attribute name="resource">
-   <Value>/crio_NI9220-2/AI2</Value>
-   </Attribute>
-</AttributeSet>
-</Property>
-							<Property Name="FPGA.PersistentID" Type="Str">{9C01275E-4039-470A-8431-6511803CA25B}</Property>
-						</Item>
-						<Item Name="Switchbox 1 contactor out" Type="Elemental IO">
-							<Property Name="eioAttrBag" Type="Xml"><AttributeSet name="">
-   <Attribute name="resource">
-   <Value>/crio_NI9220-2/AI3</Value>
-   </Attribute>
-</AttributeSet>
-</Property>
-							<Property Name="FPGA.PersistentID" Type="Str">{8FFDB343-2CAD-4695-8365-A84FA7EC12E4}</Property>
-						</Item>
-						<Item Name="Switchbox 1 IGBT 1 out" Type="Elemental IO">
-							<Property Name="eioAttrBag" Type="Xml"><AttributeSet name="">
-   <Attribute name="resource">
-   <Value>/crio_NI9220-2/AI4</Value>
-   </Attribute>
-</AttributeSet>
-</Property>
-							<Property Name="FPGA.PersistentID" Type="Str">{DDC7D276-18FA-44F5-AAAE-79C6562F9613}</Property>
-						</Item>
-						<Item Name="Switchbox 1 Voltage out" Type="Elemental IO">
-							<Property Name="eioAttrBag" Type="Xml"><AttributeSet name="">
-   <Attribute name="resource">
-   <Value>/crio_NI9220-2/AI5</Value>
-   </Attribute>
-</AttributeSet>
-</Property>
-							<Property Name="FPGA.PersistentID" Type="Str">{CD6A0E7B-62D8-4074-8C76-8A1AA3891BAC}</Property>
-						</Item>
-						<Item Name="Switchbox 2 battery voltage" Type="Elemental IO">
-							<Property Name="eioAttrBag" Type="Xml"><AttributeSet name="">
-   <Attribute name="resource">
-   <Value>/crio_NI9220-2/AI7</Value>
-   </Attribute>
-</AttributeSet>
-</Property>
-							<Property Name="FPGA.PersistentID" Type="Str">{CD379748-4C58-44A4-8655-851830A5E25B}</Property>
-						</Item>
-						<Item Name="Switchbox 2 contactor out" Type="Elemental IO">
-							<Property Name="eioAttrBag" Type="Xml"><AttributeSet name="">
-   <Attribute name="resource">
-   <Value>/crio_NI9220-2/AI8</Value>
-   </Attribute>
-</AttributeSet>
-</Property>
-							<Property Name="FPGA.PersistentID" Type="Str">{53526C7E-B355-4BBE-8A90-1905F5416A68}</Property>
-						</Item>
-						<Item Name="Switchbox 2 current" Type="Elemental IO">
-							<Property Name="eioAttrBag" Type="Xml"><AttributeSet name="">
-   <Attribute name="resource">
-   <Value>/crio_NI9220-2/AI0</Value>
-   </Attribute>
-</AttributeSet>
-</Property>
-							<Property Name="FPGA.PersistentID" Type="Str">{2501F2E9-969E-4D52-8ACA-6676A8213742}</Property>
-						</Item>
-						<Item Name="Switchbox 2 IGBT 1 out" Type="Elemental IO">
-							<Property Name="eioAttrBag" Type="Xml"><AttributeSet name="">
-   <Attribute name="resource">
-   <Value>/crio_NI9220-2/AI9</Value>
-   </Attribute>
-</AttributeSet>
-</Property>
-							<Property Name="FPGA.PersistentID" Type="Str">{3D00692E-9400-4BC5-8962-891A5B15BE97}</Property>
-						</Item>
-						<Item Name="Switchbox 2 Voltage out" Type="Elemental IO">
-							<Property Name="eioAttrBag" Type="Xml"><AttributeSet name="">
-   <Attribute name="resource">
-   <Value>/crio_NI9220-2/AI10</Value>
-   </Attribute>
-</AttributeSet>
-</Property>
-							<Property Name="FPGA.PersistentID" Type="Str">{C8E392A6-D93E-4A15-9A4A-B80664E8F6BC}</Property>
-						</Item>
 					</Item>
 					<Item Name="NI9403-DIO" Type="Folder">
+						<Item Name="Reset switch input" Type="Elemental IO">
+							<Property Name="eioAttrBag" Type="Xml"><AttributeSet name="">
+   <Attribute name="resource">
+   <Value>/crio_NI9403/DIO0</Value>
+   </Attribute>
+</AttributeSet>
+</Property>
+							<Property Name="FPGA.PersistentID" Type="Str">{F98FB644-4248-4215-A44C-4CAFBC5D9B5B}</Property>
+						</Item>
+						<Item Name="Reset switch excitation" Type="Elemental IO">
+							<Property Name="eioAttrBag" Type="Xml"><AttributeSet name="">
+   <Attribute name="resource">
+   <Value>/crio_NI9403/DIO1</Value>
+   </Attribute>
+</AttributeSet>
+</Property>
+							<Property Name="FPGA.PersistentID" Type="Str">{C91E8754-5CA8-4BA6-9A50-D25F4928277E}</Property>
+						</Item>
+						<Item Name="Interlock petting" Type="Elemental IO">
+							<Property Name="eioAttrBag" Type="Xml"><AttributeSet name="">
+   <Attribute name="resource">
+   <Value>/crio_NI9403/DIO2</Value>
+   </Attribute>
+</AttributeSet>
+</Property>
+							<Property Name="FPGA.PersistentID" Type="Str">{08473374-3F30-4D00-980F-61909D28C116}</Property>
+						</Item>
+						<Item Name="SQD ~TRIP_D-" Type="Elemental IO">
+							<Property Name="eioAttrBag" Type="Xml"><AttributeSet name="">
+   <Attribute name="resource">
+   <Value>/crio_NI9403/DIO3</Value>
+   </Attribute>
+</AttributeSet>
+</Property>
+							<Property Name="FPGA.PersistentID" Type="Str">{BD51B104-17FE-4D12-BD55-49F81FF60559}</Property>
+						</Item>
+						<Item Name="SQD ~TRIP_D+" Type="Elemental IO">
+							<Property Name="eioAttrBag" Type="Xml"><AttributeSet name="">
+   <Attribute name="resource">
+   <Value>/crio_NI9403/DIO4</Value>
+   </Attribute>
+</AttributeSet>
+</Property>
+							<Property Name="FPGA.PersistentID" Type="Str">{46D7F4FF-2AA0-4D5D-9DF0-205A9F7C7083}</Property>
+						</Item>
+						<Item Name="SQD ~TRIP_S-" Type="Elemental IO">
+							<Property Name="eioAttrBag" Type="Xml"><AttributeSet name="">
+   <Attribute name="resource">
+   <Value>/crio_NI9403/DIO5</Value>
+   </Attribute>
+</AttributeSet>
+</Property>
+							<Property Name="FPGA.PersistentID" Type="Str">{4F51CDA9-3355-439A-821A-03D3D1824B98}</Property>
+						</Item>
+						<Item Name="SQD ~TRIP_S+" Type="Elemental IO">
+							<Property Name="eioAttrBag" Type="Xml"><AttributeSet name="">
+   <Attribute name="resource">
+   <Value>/crio_NI9403/DIO6</Value>
+   </Attribute>
+</AttributeSet>
+</Property>
+							<Property Name="FPGA.PersistentID" Type="Str">{130EA0D4-BDAA-4464-A326-2048E9408028}</Property>
+						</Item>
+						<Item Name="SQD ~TRIP" Type="Elemental IO">
+							<Property Name="eioAttrBag" Type="Xml"><AttributeSet name="">
+   <Attribute name="resource">
+   <Value>/crio_NI9403/DIO7</Value>
+   </Attribute>
+</AttributeSet>
+</Property>
+							<Property Name="FPGA.PersistentID" Type="Str">{E75AA152-63C5-45A3-ADB1-082634BAC7AD}</Property>
+						</Item>
+						<Item Name="V1-V3 LED" Type="Elemental IO">
+							<Property Name="eioAttrBag" Type="Xml"><AttributeSet name="">
+   <Attribute name="resource">
+   <Value>/crio_NI9403/DIO8</Value>
+   </Attribute>
+</AttributeSet>
+</Property>
+							<Property Name="FPGA.PersistentID" Type="Str">{E05DFB50-A6DC-41F5-A966-C6B46A6B958B}</Property>
+						</Item>
 						<Item Name="alphaV2-(V1+V3)/2 LED" Type="Elemental IO">
 							<Property Name="eioAttrBag" Type="Xml"><AttributeSet name="">
    <Attribute name="resource">
@@ -583,6 +666,15 @@ DirectoryIndex index.htm
 </AttributeSet>
 </Property>
 							<Property Name="FPGA.PersistentID" Type="Str">{EFF52DEC-A6B3-432F-BAA9-1EE914BAD37E}</Property>
+						</Item>
+						<Item Name="V4-V6 LED" Type="Elemental IO">
+							<Property Name="eioAttrBag" Type="Xml"><AttributeSet name="">
+   <Attribute name="resource">
+   <Value>/crio_NI9403/DIO10</Value>
+   </Attribute>
+</AttributeSet>
+</Property>
+							<Property Name="FPGA.PersistentID" Type="Str">{7F23C43D-3EDE-4E5A-B8D3-538F0B2097D4}</Property>
 						</Item>
 						<Item Name="betaV5-(V4+V6)/2 LED" Type="Elemental IO">
 							<Property Name="eioAttrBag" Type="Xml"><AttributeSet name="">
@@ -593,6 +685,33 @@ DirectoryIndex index.htm
 </Property>
 							<Property Name="FPGA.PersistentID" Type="Str">{D364B349-96DE-4863-929E-83826C42DB52}</Property>
 						</Item>
+						<Item Name="VCL out LED" Type="Elemental IO">
+							<Property Name="eioAttrBag" Type="Xml"><AttributeSet name="">
+   <Attribute name="resource">
+   <Value>/crio_NI9403/DIO12</Value>
+   </Attribute>
+</AttributeSet>
+</Property>
+							<Property Name="FPGA.PersistentID" Type="Str">{EBA7D551-B24E-4AC5-84EF-5E828114319A}</Property>
+						</Item>
+						<Item Name="VCL in LED" Type="Elemental IO">
+							<Property Name="eioAttrBag" Type="Xml"><AttributeSet name="">
+   <Attribute name="resource">
+   <Value>/crio_NI9403/DIO13</Value>
+   </Attribute>
+</AttributeSet>
+</Property>
+							<Property Name="FPGA.PersistentID" Type="Str">{79F96EDB-3583-4A22-8F78-42165E4FE320}</Property>
+						</Item>
+						<Item Name="Bus out LED" Type="Elemental IO">
+							<Property Name="eioAttrBag" Type="Xml"><AttributeSet name="">
+   <Attribute name="resource">
+   <Value>/crio_NI9403/DIO14</Value>
+   </Attribute>
+</AttributeSet>
+</Property>
+							<Property Name="FPGA.PersistentID" Type="Str">{12F6A549-763C-4876-A0FF-F106F2C516F3}</Property>
+						</Item>
 						<Item Name="Bus in LED" Type="Elemental IO">
 							<Property Name="eioAttrBag" Type="Xml"><AttributeSet name="">
    <Attribute name="resource">
@@ -602,14 +721,77 @@ DirectoryIndex index.htm
 </Property>
 							<Property Name="FPGA.PersistentID" Type="Str">{132F41A6-E1BA-4A9E-B3A1-FF45F8D73415}</Property>
 						</Item>
-						<Item Name="Bus out LED" Type="Elemental IO">
+						<Item Name="Switchbox 1 Contactor" Type="Elemental IO">
 							<Property Name="eioAttrBag" Type="Xml"><AttributeSet name="">
    <Attribute name="resource">
-   <Value>/crio_NI9403/DIO14</Value>
+   <Value>/crio_NI9403/DIO16</Value>
    </Attribute>
 </AttributeSet>
 </Property>
-							<Property Name="FPGA.PersistentID" Type="Str">{56BECDB8-E5CB-4196-AD56-3112561A2FB0}</Property>
+							<Property Name="FPGA.PersistentID" Type="Str">{817B5A7E-60D4-418A-B9DE-67FD8928FBB8}</Property>
+						</Item>
+						<Item Name="Switchbox 1 IGBT" Type="Elemental IO">
+							<Property Name="eioAttrBag" Type="Xml"><AttributeSet name="">
+   <Attribute name="resource">
+   <Value>/crio_NI9403/DIO17</Value>
+   </Attribute>
+</AttributeSet>
+</Property>
+							<Property Name="FPGA.PersistentID" Type="Str">{BDDE1273-076F-4648-811F-42BD120FF1AF}</Property>
+						</Item>
+						<Item Name="SQD_HEATER_PULSE" Type="Elemental IO">
+							<Property Name="eioAttrBag" Type="Xml"><AttributeSet name="">
+   <Attribute name="resource">
+   <Value>/crio_NI9403/DIO18</Value>
+   </Attribute>
+</AttributeSet>
+</Property>
+							<Property Name="FPGA.PersistentID" Type="Str">{EA2FD9FB-295D-49C4-8B52-FD3665CF5581}</Property>
+						</Item>
+						<Item Name="SQD_~QPLOOP_STATE" Type="Elemental IO">
+							<Property Name="eioAttrBag" Type="Xml"><AttributeSet name="">
+   <Attribute name="resource">
+   <Value>/crio_NI9403/DIO19</Value>
+   </Attribute>
+</AttributeSet>
+</Property>
+							<Property Name="FPGA.PersistentID" Type="Str">{3A3C2A1D-A491-4EFB-9DEA-6F7400FC205A}</Property>
+						</Item>
+						<Item Name="Watchdog LED" Type="Elemental IO">
+							<Property Name="eioAttrBag" Type="Xml"><AttributeSet name="">
+   <Attribute name="resource">
+   <Value>/crio_NI9403/DIO22</Value>
+   </Attribute>
+</AttributeSet>
+</Property>
+							<Property Name="FPGA.PersistentID" Type="Str">{82CCFD6A-8B31-46D5-B7AE-56F89D1E121D}</Property>
+						</Item>
+						<Item Name="Quench! LED" Type="Elemental IO">
+							<Property Name="eioAttrBag" Type="Xml"><AttributeSet name="">
+   <Attribute name="resource">
+   <Value>/crio_NI9403/DIO23</Value>
+   </Attribute>
+</AttributeSet>
+</Property>
+							<Property Name="FPGA.PersistentID" Type="Str">{33E5F483-134E-414A-A6E7-4F3005D08D2F}</Property>
+						</Item>
+						<Item Name="Jumper LED" Type="Elemental IO">
+							<Property Name="eioAttrBag" Type="Xml"><AttributeSet name="">
+   <Attribute name="resource">
+   <Value>/crio_NI9403/DIO24</Value>
+   </Attribute>
+</AttributeSet>
+</Property>
+							<Property Name="FPGA.PersistentID" Type="Str">{1A09CF8C-C4C7-4140-8FF1-823657C9FACB}</Property>
+						</Item>
+						<Item Name="Jumper+ to gnd LED" Type="Elemental IO">
+							<Property Name="eioAttrBag" Type="Xml"><AttributeSet name="">
+   <Attribute name="resource">
+   <Value>/crio_NI9403/DIO25</Value>
+   </Attribute>
+</AttributeSet>
+</Property>
+							<Property Name="FPGA.PersistentID" Type="Str">{CC85F497-AC56-4F99-ACCA-38C3C0086A4E}</Property>
 						</Item>
 						<Item Name="External trigger LED" Type="Elemental IO">
 							<Property Name="eioAttrBag" Type="Xml"><AttributeSet name="">
@@ -619,33 +801,6 @@ DirectoryIndex index.htm
 </AttributeSet>
 </Property>
 							<Property Name="FPGA.PersistentID" Type="Str">{CCEE7B39-C879-4989-B711-86145C65E50A}</Property>
-						</Item>
-						<Item Name="Interlock petting" Type="Elemental IO">
-							<Property Name="eioAttrBag" Type="Xml"><AttributeSet name="">
-   <Attribute name="resource">
-   <Value>/crio_NI9403/DIO2</Value>
-   </Attribute>
-</AttributeSet>
-</Property>
-							<Property Name="FPGA.PersistentID" Type="Str">{BD0C1913-2298-40F2-BDFD-7493A99CDF91}</Property>
-						</Item>
-						<Item Name="Jumper LED" Type="Elemental IO">
-							<Property Name="eioAttrBag" Type="Xml"><AttributeSet name="">
-   <Attribute name="resource">
-   <Value>/crio_NI9403/DIO24</Value>
-   </Attribute>
-</AttributeSet>
-</Property>
-							<Property Name="FPGA.PersistentID" Type="Str">{3465B530-DF67-4609-8FB7-9AB47F86F3CB}</Property>
-						</Item>
-						<Item Name="Jumper+ to gnd LED" Type="Elemental IO">
-							<Property Name="eioAttrBag" Type="Xml"><AttributeSet name="">
-   <Attribute name="resource">
-   <Value>/crio_NI9403/DIO25</Value>
-   </Attribute>
-</AttributeSet>
-</Property>
-							<Property Name="FPGA.PersistentID" Type="Str">{1003ADAA-3098-48DD-B0C6-67BA1D7BC3A9}</Property>
 						</Item>
 						<Item Name="Q Loop monitor energize" Type="Elemental IO">
 							<Property Name="eioAttrBag" Type="Xml"><AttributeSet name="">
@@ -665,161 +820,20 @@ DirectoryIndex index.htm
 </Property>
 							<Property Name="FPGA.PersistentID" Type="Str">{58D90045-0C49-47A0-83FE-72AD9826E1CB}</Property>
 						</Item>
-						<Item Name="Quench! LED" Type="Elemental IO">
-							<Property Name="eioAttrBag" Type="Xml"><AttributeSet name="">
-   <Attribute name="resource">
-   <Value>/crio_NI9403/DIO23</Value>
-   </Attribute>
-</AttributeSet>
-</Property>
-							<Property Name="FPGA.PersistentID" Type="Str">{378F9077-A93C-4FC7-8D6B-11E68F28174C}</Property>
-						</Item>
-						<Item Name="Reset switch excitation" Type="Elemental IO">
-							<Property Name="eioAttrBag" Type="Xml"><AttributeSet name="">
-   <Attribute name="resource">
-   <Value>/crio_NI9403/DIO1</Value>
-   </Attribute>
-</AttributeSet>
-</Property>
-							<Property Name="FPGA.PersistentID" Type="Str">{25446317-D31B-4523-920C-B14AAD0B0E38}</Property>
-						</Item>
-						<Item Name="Reset switch input" Type="Elemental IO">
-							<Property Name="eioAttrBag" Type="Xml"><AttributeSet name="">
-   <Attribute name="resource">
-   <Value>/crio_NI9403/DIO0</Value>
-   </Attribute>
-</AttributeSet>
-</Property>
-							<Property Name="FPGA.PersistentID" Type="Str">{51F93FA8-3CC4-4D99-8079-3FA2549E8496}</Property>
-						</Item>
-						<Item Name="SQD ~TRIP" Type="Elemental IO">
-							<Property Name="eioAttrBag" Type="Xml"><AttributeSet name="">
-   <Attribute name="resource">
-   <Value>/crio_NI9403/DIO7</Value>
-   </Attribute>
-</AttributeSet>
-</Property>
-							<Property Name="FPGA.PersistentID" Type="Str">{A2BED1F3-0297-4E7A-9889-5C59717D7015}</Property>
-						</Item>
-						<Item Name="SQD ~TRIP_D+" Type="Elemental IO">
-							<Property Name="eioAttrBag" Type="Xml"><AttributeSet name="">
-   <Attribute name="resource">
-   <Value>/crio_NI9403/DIO4</Value>
-   </Attribute>
-</AttributeSet>
-</Property>
-							<Property Name="FPGA.PersistentID" Type="Str">{EAECDDF0-C0C6-4F4B-A938-538F1EB80D2C}</Property>
-						</Item>
-						<Item Name="SQD ~TRIP_D-" Type="Elemental IO">
-							<Property Name="eioAttrBag" Type="Xml"><AttributeSet name="">
-   <Attribute name="resource">
-   <Value>/crio_NI9403/DIO3</Value>
-   </Attribute>
-</AttributeSet>
-</Property>
-							<Property Name="FPGA.PersistentID" Type="Str">{AFD1B5F9-3C53-4468-9792-5E8415A6AF24}</Property>
-						</Item>
-						<Item Name="SQD ~TRIP_S+" Type="Elemental IO">
-							<Property Name="eioAttrBag" Type="Xml"><AttributeSet name="">
-   <Attribute name="resource">
-   <Value>/crio_NI9403/DIO6</Value>
-   </Attribute>
-</AttributeSet>
-</Property>
-							<Property Name="FPGA.PersistentID" Type="Str">{291EAA01-BEE2-4980-9059-1360A1D62D97}</Property>
-						</Item>
-						<Item Name="SQD ~TRIP_S-" Type="Elemental IO">
-							<Property Name="eioAttrBag" Type="Xml"><AttributeSet name="">
-   <Attribute name="resource">
-   <Value>/crio_NI9403/DIO5</Value>
-   </Attribute>
-</AttributeSet>
-</Property>
-							<Property Name="FPGA.PersistentID" Type="Str">{8CA151BC-E266-4680-8983-4EFCCA385853}</Property>
-						</Item>
-						<Item Name="SQD_HEATER_PULSE" Type="Elemental IO">
-							<Property Name="eioAttrBag" Type="Xml"><AttributeSet name="">
-   <Attribute name="resource">
-   <Value>/crio_NI9403/DIO18</Value>
-   </Attribute>
-</AttributeSet>
-</Property>
-							<Property Name="FPGA.PersistentID" Type="Str">{E31D4DA2-57CF-4AC2-B72A-17F47EBE747A}</Property>
-						</Item>
-						<Item Name="SQD_~QPLOOP_STATE" Type="Elemental IO">
-							<Property Name="eioAttrBag" Type="Xml"><AttributeSet name="">
-   <Attribute name="resource">
-   <Value>/crio_NI9403/DIO19</Value>
-   </Attribute>
-</AttributeSet>
-</Property>
-							<Property Name="FPGA.PersistentID" Type="Str">{43CEF9B0-EE85-425C-9AE3-1C6792248BA1}</Property>
-						</Item>
-						<Item Name="Switchbox 1 Contactor" Type="Elemental IO">
-							<Property Name="eioAttrBag" Type="Xml"><AttributeSet name="">
-   <Attribute name="resource">
-   <Value>/crio_NI9403/DIO16</Value>
-   </Attribute>
-</AttributeSet>
-</Property>
-							<Property Name="FPGA.PersistentID" Type="Str">{212E9ADD-BAD0-43F6-BABF-E2C3131DEB8D}</Property>
-						</Item>
-						<Item Name="Switchbox 1 IGBT" Type="Elemental IO">
-							<Property Name="eioAttrBag" Type="Xml"><AttributeSet name="">
-   <Attribute name="resource">
-   <Value>/crio_NI9403/DIO17</Value>
-   </Attribute>
-</AttributeSet>
-</Property>
-							<Property Name="FPGA.PersistentID" Type="Str">{AA63512A-0EDB-4EF0-B398-3217D86399C5}</Property>
-						</Item>
-						<Item Name="V1-V3 LED" Type="Elemental IO">
-							<Property Name="eioAttrBag" Type="Xml"><AttributeSet name="">
-   <Attribute name="resource">
-   <Value>/crio_NI9403/DIO8</Value>
-   </Attribute>
-</AttributeSet>
-</Property>
-							<Property Name="FPGA.PersistentID" Type="Str">{716F9B75-0C85-46D1-8BC2-2C7B39277C9B}</Property>
-						</Item>
-						<Item Name="V4-V6 LED" Type="Elemental IO">
-							<Property Name="eioAttrBag" Type="Xml"><AttributeSet name="">
-   <Attribute name="resource">
-   <Value>/crio_NI9403/DIO10</Value>
-   </Attribute>
-</AttributeSet>
-</Property>
-							<Property Name="FPGA.PersistentID" Type="Str">{35DB8FE2-E565-4444-A0A1-4E277F44A3AC}</Property>
-						</Item>
-						<Item Name="VCL in LED" Type="Elemental IO">
-							<Property Name="eioAttrBag" Type="Xml"><AttributeSet name="">
-   <Attribute name="resource">
-   <Value>/crio_NI9403/DIO13</Value>
-   </Attribute>
-</AttributeSet>
-</Property>
-							<Property Name="FPGA.PersistentID" Type="Str">{3F78D1F5-6528-4C2D-AD53-D8B7F221CA60}</Property>
-						</Item>
-						<Item Name="VCL out LED" Type="Elemental IO">
-							<Property Name="eioAttrBag" Type="Xml"><AttributeSet name="">
-   <Attribute name="resource">
-   <Value>/crio_NI9403/DIO12</Value>
-   </Attribute>
-</AttributeSet>
-</Property>
-							<Property Name="FPGA.PersistentID" Type="Str">{0ACE9B7A-26CA-4E46-9CD3-8689FE9B76BA}</Property>
-						</Item>
-						<Item Name="Watchdog LED" Type="Elemental IO">
-							<Property Name="eioAttrBag" Type="Xml"><AttributeSet name="">
-   <Attribute name="resource">
-   <Value>/crio_NI9403/DIO22</Value>
-   </Attribute>
-</AttributeSet>
-</Property>
-							<Property Name="FPGA.PersistentID" Type="Str">{692D20E4-7FA1-4502-94F1-6F6867AE8791}</Property>
-						</Item>
 					</Item>
 					<Item Name="NI9485-relays" Type="Folder">
+						<Item Name="Q Loop PQD" Type="Elemental IO">
+							<Property Name="eioAttrBag" Type="Xml"><AttributeSet name="">
+   <Attribute name="ArbitrationForOutputData">
+   <Value>NeverArbitrate</Value>
+   </Attribute>
+   <Attribute name="resource">
+   <Value>/crio_NI9485/CH0</Value>
+   </Attribute>
+</AttributeSet>
+</Property>
+							<Property Name="FPGA.PersistentID" Type="Str">{6B678B93-16C1-4C19-87A2-96A91B93A605}</Property>
+						</Item>
 						<Item Name="Primary loopback" Type="Elemental IO">
 							<Property Name="eioAttrBag" Type="Xml"><AttributeSet name="">
    <Attribute name="ArbitrationForOutputData">
@@ -831,18 +845,6 @@ DirectoryIndex index.htm
 </AttributeSet>
 </Property>
 							<Property Name="FPGA.PersistentID" Type="Str">{1EE7BBAE-2FBE-4AE2-A7E9-645C8217B2C7}</Property>
-						</Item>
-						<Item Name="Q Loop PQD" Type="Elemental IO">
-							<Property Name="eioAttrBag" Type="Xml"><AttributeSet name="">
-   <Attribute name="ArbitrationForOutputData">
-   <Value>NeverArbitrate</Value>
-   </Attribute>
-   <Attribute name="resource">
-   <Value>/crio_NI9485/CH0</Value>
-   </Attribute>
-</AttributeSet>
-</Property>
-							<Property Name="FPGA.PersistentID" Type="Str">{1176A736-4349-410A-9A54-1F5D65262B0A}</Property>
 						</Item>
 					</Item>
 					<Item Name="40 MHz Onboard Clock" Type="FPGA Base Clock">
@@ -1080,10 +1082,7 @@ DirectoryIndex index.htm
 				</Item>
 				<Item Name="Dependencies" Type="Dependencies">
 					<Item Name="vi.lib" Type="Folder">
-						<Item Name="Clear Errors.vi" Type="VI" URL="/&lt;vilib&gt;/Utility/error.llb/Clear Errors.vi"/>
 						<Item Name="lvSimController.dll" Type="Document" URL="/&lt;vilib&gt;/rvi/Simulation/lvSimController.dll"/>
-						<Item Name="niFPGA Boolean Crossing.vi" Type="VI" URL="/&lt;vilib&gt;/express/rvi/analysis/control/nonlinear/niFPGA Boolean Crossing.vi"/>
-						<Item Name="niFPGA I32xI32 Dot Product - 3 elements I64.vi" Type="VI" URL="/&lt;vilib&gt;/rvi/Analysis/utilities/niFPGA I32xI32 Dot Product - 3 elements I64.vi"/>
 					</Item>
 				</Item>
 				<Item Name="Build Specifications" Type="Build">
@@ -1172,49 +1171,9 @@ DirectoryIndex index.htm
 		<Item Name="Dependencies" Type="Dependencies">
 			<Item Name="user.lib" Type="Folder">
 				<Item Name="Current VIs Parent Directory__ogtk.vi" Type="VI" URL="/&lt;userlib&gt;/_OpenG.lib/file/file.llb/Current VIs Parent Directory__ogtk.vi"/>
-				<Item Name="Current VIs Parents Ref__ogtk.vi" Type="VI" URL="/&lt;userlib&gt;/_OpenG.lib/appcontrol/appcontrol.llb/Current VIs Parents Ref__ogtk.vi"/>
-				<Item Name="MGI Create Directory Chain Behavior Enum.ctl" Type="VI" URL="/&lt;userlib&gt;/_MGI/File/MGI Create Directory Chain Behavior Enum.ctl"/>
-				<Item Name="MGI Create Directory Chain.vi" Type="VI" URL="/&lt;userlib&gt;/_MGI/File/MGI Create Directory Chain.vi"/>
-				<Item Name="MGI Get Cluster Elements.vi" Type="VI" URL="/&lt;userlib&gt;/_MGI/Cluster/MGI Get Cluster Elements.vi"/>
-				<Item Name="MGI Hex Str to U8 Data.vi" Type="VI" URL="/&lt;userlib&gt;/_MGI/String/MGI Hex Str to U8 Data.vi"/>
-				<Item Name="MGI Insert Reserved Error.vi" Type="VI" URL="/&lt;userlib&gt;/_MGI/Error Handling/MGI Insert Reserved Error.vi"/>
 				<Item Name="MGI Read Anything.vi" Type="VI" URL="/&lt;userlib&gt;/_MGI/Read Write Anything/MGI Read Anything.vi"/>
-				<Item Name="MGI RWA Anything to String.vi" Type="VI" URL="/&lt;userlib&gt;/_MGI/Read Write Anything/MGI RWA Anything to String.vi"/>
-				<Item Name="MGI RWA Build Array Name.vi" Type="VI" URL="/&lt;userlib&gt;/_MGI/Read Write Anything/MGI RWA Build Array Name.vi"/>
-				<Item Name="MGI RWA Build Line.vi" Type="VI" URL="/&lt;userlib&gt;/_MGI/Read Write Anything/MGI RWA Build Line.vi"/>
-				<Item Name="MGI RWA Convertion Direction Enum.ctl" Type="VI" URL="/&lt;userlib&gt;/_MGI/Read Write Anything/MGI RWA Convertion Direction Enum.ctl"/>
-				<Item Name="MGI RWA Enque Top Level Data.vi" Type="VI" URL="/&lt;userlib&gt;/_MGI/Read Write Anything/MGI RWA Enque Top Level Data.vi"/>
-				<Item Name="MGI RWA Get Type Info.vi" Type="VI" URL="/&lt;userlib&gt;/_MGI/Read Write Anything/MGI RWA Get Type Info.vi"/>
-				<Item Name="MGI RWA Handle Tag or Refnum.vi" Type="VI" URL="/&lt;userlib&gt;/_MGI/Read Write Anything/MGI RWA Handle Tag or Refnum.vi"/>
-				<Item Name="MGI RWA INI Tag Lookup.vi" Type="VI" URL="/&lt;userlib&gt;/_MGI/Read Write Anything/MGI RWA INI Tag Lookup.vi"/>
 				<Item Name="MGI RWA Options Cluster.ctl" Type="VI" URL="/&lt;userlib&gt;/_MGI/Read Write Anything/MGI RWA Options Cluster.ctl"/>
-				<Item Name="MGI RWA Process Array Elements.vi" Type="VI" URL="/&lt;userlib&gt;/_MGI/Read Write Anything/MGI RWA Process Array Elements.vi"/>
-				<Item Name="MGI RWA Read Strings from File.vi" Type="VI" URL="/&lt;userlib&gt;/_MGI/Read Write Anything/MGI RWA Read Strings from File.vi"/>
-				<Item Name="MGI RWA Remove EOLs and Slashes.vi" Type="VI" URL="/&lt;userlib&gt;/_MGI/Read Write Anything/MGI RWA Remove EOLs and Slashes.vi"/>
-				<Item Name="MGI RWA Replace Characters.vi" Type="VI" URL="/&lt;userlib&gt;/_MGI/Read Write Anything/MGI RWA Replace Characters.vi"/>
-				<Item Name="MGI RWA String To Anything.vi" Type="VI" URL="/&lt;userlib&gt;/_MGI/Read Write Anything/MGI RWA String To Anything.vi"/>
-				<Item Name="MGI RWA Tag Lookup Cluster.ctl" Type="VI" URL="/&lt;userlib&gt;/_MGI/Read Write Anything/MGI RWA Tag Lookup Cluster.ctl"/>
-				<Item Name="MGI RWA Unprocess Array Elements.vi" Type="VI" URL="/&lt;userlib&gt;/_MGI/Read Write Anything/MGI RWA Unprocess Array Elements.vi"/>
-				<Item Name="MGI RWA Unreplace Characters.vi" Type="VI" URL="/&lt;userlib&gt;/_MGI/Read Write Anything/MGI RWA Unreplace Characters.vi"/>
-				<Item Name="MGI RWA Write Strings to File.vi" Type="VI" URL="/&lt;userlib&gt;/_MGI/Read Write Anything/MGI RWA Write Strings to File.vi"/>
-				<Item Name="MGI Scan From String (CDB).vi" Type="VI" URL="/&lt;userlib&gt;/_MGI/String/MGI Scan From String/MGI Scan From String (CDB).vi"/>
-				<Item Name="MGI Scan From String (CDB[]).vi" Type="VI" URL="/&lt;userlib&gt;/_MGI/String/MGI Scan From String/MGI Scan From String (CDB[]).vi"/>
-				<Item Name="MGI Scan From String (CSG).vi" Type="VI" URL="/&lt;userlib&gt;/_MGI/String/MGI Scan From String/MGI Scan From String (CSG).vi"/>
-				<Item Name="MGI Scan From String (CSG[]).vi" Type="VI" URL="/&lt;userlib&gt;/_MGI/String/MGI Scan From String/MGI Scan From String (CSG[]).vi"/>
-				<Item Name="MGI Scan From String (CXT).vi" Type="VI" URL="/&lt;userlib&gt;/_MGI/String/MGI Scan From String/MGI Scan From String (CXT).vi"/>
-				<Item Name="MGI Scan From String (CXT[]).vi" Type="VI" URL="/&lt;userlib&gt;/_MGI/String/MGI Scan From String/MGI Scan From String (CXT[]).vi"/>
-				<Item Name="MGI Scan From String (DBL[]).vi" Type="VI" URL="/&lt;userlib&gt;/_MGI/String/MGI Scan From String/MGI Scan From String (DBL[]).vi"/>
-				<Item Name="MGI Scan From String.vi" Type="VI" URL="/&lt;userlib&gt;/_MGI/String/MGI Scan From String.vi"/>
-				<Item Name="MGI Suppress Error Code (Array).vi" Type="VI" URL="/&lt;userlib&gt;/_MGI/Error Handling/MGI Suppress Error Code/MGI Suppress Error Code (Array).vi"/>
-				<Item Name="MGI Suppress Error Code (Scalar).vi" Type="VI" URL="/&lt;userlib&gt;/_MGI/Error Handling/MGI Suppress Error Code/MGI Suppress Error Code (Scalar).vi"/>
-				<Item Name="MGI Suppress Error Code.vi" Type="VI" URL="/&lt;userlib&gt;/_MGI/Error Handling/MGI Suppress Error Code.vi"/>
-				<Item Name="MGI U8 Data to Hex Str.vi" Type="VI" URL="/&lt;userlib&gt;/_MGI/String/MGI U8 Data to Hex Str.vi"/>
-				<Item Name="MGI Windows Get Regional String.vi" Type="VI" URL="/&lt;userlib&gt;/_MGI/String/MGI Windows Get Regional String.vi"/>
-				<Item Name="MGI Windows Regional Ring.ctl" Type="VI" URL="/&lt;userlib&gt;/_MGI/String/MGI Windows Get Regional String/MGI Windows Regional Ring.ctl"/>
 				<Item Name="MGI Write Anything.vi" Type="VI" URL="/&lt;userlib&gt;/_MGI/Read Write Anything/MGI Write Anything.vi"/>
-				<Item Name="Strip Path - Arrays__ogtk.vi" Type="VI" URL="/&lt;userlib&gt;/_OpenG.lib/file/file.llb/Strip Path - Arrays__ogtk.vi"/>
-				<Item Name="Strip Path - Traditional__ogtk.vi" Type="VI" URL="/&lt;userlib&gt;/_OpenG.lib/file/file.llb/Strip Path - Traditional__ogtk.vi"/>
-				<Item Name="Strip Path__ogtk.vi" Type="VI" URL="/&lt;userlib&gt;/_OpenG.lib/file/file.llb/Strip Path__ogtk.vi"/>
 			</Item>
 			<Item Name="vi.lib" Type="Folder">
 				<Item Name="BuildHelpPath.vi" Type="VI" URL="/&lt;vilib&gt;/Utility/error.llb/BuildHelpPath.vi"/>
@@ -1226,8 +1185,6 @@ DirectoryIndex index.htm
 				<Item Name="Dflt Data Dir.vi" Type="VI" URL="/&lt;vilib&gt;/Utility/file.llb/Dflt Data Dir.vi"/>
 				<Item Name="DialogType.ctl" Type="VI" URL="/&lt;vilib&gt;/Utility/error.llb/DialogType.ctl"/>
 				<Item Name="DialogTypeEnum.ctl" Type="VI" URL="/&lt;vilib&gt;/Utility/error.llb/DialogTypeEnum.ctl"/>
-				<Item Name="DTbl Empty Digital.vi" Type="VI" URL="/&lt;vilib&gt;/Waveform/DTblOps.llb/DTbl Empty Digital.vi"/>
-				<Item Name="DWDT Empty Digital.vi" Type="VI" URL="/&lt;vilib&gt;/Waveform/DWDTOps.llb/DWDT Empty Digital.vi"/>
 				<Item Name="Error Cluster From Error Code.vi" Type="VI" URL="/&lt;vilib&gt;/Utility/error.llb/Error Cluster From Error Code.vi"/>
 				<Item Name="Error Code Database.vi" Type="VI" URL="/&lt;vilib&gt;/Utility/error.llb/Error Code Database.vi"/>
 				<Item Name="ErrWarn.ctl" Type="VI" URL="/&lt;vilib&gt;/Utility/error.llb/ErrWarn.ctl"/>
@@ -1244,7 +1201,6 @@ DirectoryIndex index.htm
 				<Item Name="LabVIEWSMTPClient.lvlib" Type="Library" URL="/&lt;vilib&gt;/smtpClient/LabVIEWSMTPClient.lvlib"/>
 				<Item Name="Longest Line Length in Pixels.vi" Type="VI" URL="/&lt;vilib&gt;/Utility/error.llb/Longest Line Length in Pixels.vi"/>
 				<Item Name="LVBoundsTypeDef.ctl" Type="VI" URL="/&lt;vilib&gt;/Utility/miscctls.llb/LVBoundsTypeDef.ctl"/>
-				<Item Name="LVNumericRepresentation.ctl" Type="VI" URL="/&lt;vilib&gt;/numeric/LVNumericRepresentation.ctl"/>
 				<Item Name="LVRectTypeDef.ctl" Type="VI" URL="/&lt;vilib&gt;/Utility/miscctls.llb/LVRectTypeDef.ctl"/>
 				<Item Name="MD5Checksum core.vi" Type="VI" URL="/&lt;vilib&gt;/Utility/MD5Checksum.llb/MD5Checksum core.vi"/>
 				<Item Name="MD5Checksum format message-digest.vi" Type="VI" URL="/&lt;vilib&gt;/Utility/MD5Checksum.llb/MD5Checksum format message-digest.vi"/>
@@ -1269,15 +1225,10 @@ DirectoryIndex index.htm
 				<Item Name="Three Button Dialog CORE.vi" Type="VI" URL="/&lt;vilib&gt;/Utility/error.llb/Three Button Dialog CORE.vi"/>
 				<Item Name="Three Button Dialog.vi" Type="VI" URL="/&lt;vilib&gt;/Utility/error.llb/Three Button Dialog.vi"/>
 				<Item Name="Trim Whitespace.vi" Type="VI" URL="/&lt;vilib&gt;/Utility/error.llb/Trim Whitespace.vi"/>
-				<Item Name="VariantType.lvlib" Type="Library" URL="/&lt;vilib&gt;/Utility/VariantDataType/VariantType.lvlib"/>
 				<Item Name="whitespace.ctl" Type="VI" URL="/&lt;vilib&gt;/Utility/error.llb/whitespace.ctl"/>
 			</Item>
 			<Item Name="32tprotectionrio_FPGATarget_DetectionFPGAMai_VOP2+YT4CZc.lvbitx" Type="Document" URL="../FPGA Bitfiles/32tprotectionrio_FPGATarget_DetectionFPGAMai_VOP2+YT4CZc.lvbitx"/>
-			<Item Name="Find Local NHMFL ENET Address.vi" Type="VI" URL="../../NML_Data_Acquisition/Sub VIs/Find Local NHMFL ENET Address.vi"/>
 			<Item Name="Get System Name.vi" Type="VI" URL="../../NML_Data_Acquisition/NHMFL SCM PS Control/Get System Name.vi"/>
-			<Item Name="kernel32.dll" Type="Document" URL="kernel32.dll">
-				<Property Name="NI.PreserveRelativePath" Type="Bool">true</Property>
-			</Item>
 			<Item Name="lvanlys.dll" Type="Document" URL="/&lt;resource&gt;/lvanlys.dll"/>
 			<Item Name="NiFpgaLv.dll" Type="Document" URL="NiFpgaLv.dll">
 				<Property Name="NI.PreserveRelativePath" Type="Bool">true</Property>
@@ -2512,8 +2463,6 @@ DirectoryIndex index.htm
 				<Item Name="Dependencies" Type="Dependencies">
 					<Item Name="vi.lib" Type="Folder">
 						<Item Name="lvSimController.dll" Type="Document" URL="/&lt;vilib&gt;/rvi/Simulation/lvSimController.dll"/>
-						<Item Name="niFPGA Boolean Crossing.vi" Type="VI" URL="/&lt;vilib&gt;/express/rvi/analysis/control/nonlinear/niFPGA Boolean Crossing.vi"/>
-						<Item Name="niFPGA I32xI32 Dot Product - 3 elements I64.vi" Type="VI" URL="/&lt;vilib&gt;/rvi/Analysis/utilities/niFPGA I32xI32 Dot Product - 3 elements I64.vi"/>
 					</Item>
 				</Item>
 				<Item Name="Build Specifications" Type="Build">
@@ -3674,8 +3623,6 @@ DirectoryIndex index.htm
 				<Item Name="Dependencies" Type="Dependencies">
 					<Item Name="vi.lib" Type="Folder">
 						<Item Name="lvSimController.dll" Type="Document" URL="/&lt;vilib&gt;/rvi/Simulation/lvSimController.dll"/>
-						<Item Name="niFPGA Boolean Crossing.vi" Type="VI" URL="/&lt;vilib&gt;/express/rvi/analysis/control/nonlinear/niFPGA Boolean Crossing.vi"/>
-						<Item Name="niFPGA I32xI32 Dot Product - 3 elements I64.vi" Type="VI" URL="/&lt;vilib&gt;/rvi/Analysis/utilities/niFPGA I32xI32 Dot Product - 3 elements I64.vi"/>
 					</Item>
 				</Item>
 				<Item Name="Build Specifications" Type="Build">
@@ -4843,8 +4790,6 @@ DirectoryIndex index.htm
 				<Item Name="Dependencies" Type="Dependencies">
 					<Item Name="vi.lib" Type="Folder">
 						<Item Name="lvSimController.dll" Type="Document" URL="/&lt;vilib&gt;/rvi/Simulation/lvSimController.dll"/>
-						<Item Name="niFPGA Boolean Crossing.vi" Type="VI" URL="/&lt;vilib&gt;/express/rvi/analysis/control/nonlinear/niFPGA Boolean Crossing.vi"/>
-						<Item Name="niFPGA I32xI32 Dot Product - 3 elements I64.vi" Type="VI" URL="/&lt;vilib&gt;/rvi/Analysis/utilities/niFPGA I32xI32 Dot Product - 3 elements I64.vi"/>
 					</Item>
 				</Item>
 				<Item Name="Build Specifications" Type="Build">
