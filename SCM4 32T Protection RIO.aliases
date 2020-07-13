@@ -2,7 +2,7 @@
 32T-Interlock-RIO = "32t-interlock-rio.ad.magnet.fsu.edu"
 
 [My Computer]
-My Computer = "192.168.246.130"
+My Computer = "10.139.0.213"
 
 [RT CompactRIO Target 9042]
 RT CompactRIO Target 9042 = "0.0.0.0"
