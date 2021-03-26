@@ -15,4 +15,3 @@ RT CompactRIO Target 9049 = "0.0.0.0"
 
 [SCM4-PrimaryProtection]
 SCM4-PrimaryProtection = "SCM4-PrimaryProtection.ad.magnet.fsu.edu"
-
