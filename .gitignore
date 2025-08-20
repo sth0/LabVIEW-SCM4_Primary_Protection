@@ -1,4 +1,6 @@
 # LabVIEW Files #
 #################
-.DS_Store
 Builds
+.DS_Store
+Icon?
+*.aliases
